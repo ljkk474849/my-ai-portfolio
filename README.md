@@ -1,2 +1,2 @@
-# Name : Mohammed Hassan
-# Department : ECE
+# Name : karthik kumar J
+# Department : IT
